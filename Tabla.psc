@@ -1,0 +1,8 @@
+Algoritmo Tabla
+	Definir n, i Como Entero;
+	Escribir "¿Qué tabla desea ver?";
+	Leer n;
+	Para i <- 1 Hasta 10 Con Paso 1 Hacer
+	Escribir n, " x ", i, " = ", n * i;
+FinPara
+FinAlgoritmo
